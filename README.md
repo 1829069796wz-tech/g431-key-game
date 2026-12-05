@@ -7,6 +7,14 @@
 
 ![实物](docs/board.jpg)
 
+## 演示
+
+按一次，多亮一组；连对 4 次，8 颗灯一起闪。
+
+![演示](docs/demo.gif)
+
+[▶ 完整 21 秒演示视频（带字幕，1080×1920，2.2 MB）](docs/demo.mp4)
+
 ## 玩法
 
 1. 上电后，程序在 LED1–LED4 里随机挑一颗点亮。
@@ -64,7 +72,10 @@ g431_hall/
 │   ├── g431_hall.uvprojx    # Keil 工程
 │   ├── startup_stm32g431xx.s
 │   └── RTE/                 # 器件支持文件
-├── docs/board.jpg
+├── docs/
+│   ├── board.jpg            # 实物图
+│   ├── demo.gif             # README 里的演示动图
+│   └── demo.mp4             # 完整演示视频
 ├── g431_hall.ioc            # CubeMX 配置（引脚、时钟都在里面）
 └── README.md
 ```
